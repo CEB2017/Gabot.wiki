@@ -1,5 +1,12 @@
 ## Command list
 
+### Help
+
+   `?help` : List bot commands
+
+<img src="https://github.com/CEB2017/Gabot/blob/master/pic/Help-group.jpg" width="260" />
+<img src="https://github.com/CEB2017/Gabot/blob/master/pic/Help-personal.jpg" width="260" />
+
 ### Reminder
 
 * #### Group
