@@ -19,6 +19,7 @@ You can read along or just click one of the list below to jump on the part you w
 * [Contributor](#contributor)
 
 ## Requirements
+* Internet connection
 * Kindness
 * Human brain
 * Motivation
@@ -105,14 +106,21 @@ When creating pull request, you need to explain these:
 
 ### Developing
 
-Ah, hello there!:wave::wave: Gabot is looking for you! Have you noticed that Gabot is speak in `Python`? Yeah, it's easy to learn that ain't it? Gabot loves it.
+Ah, hello there!:wave::wave: Gabot is looking for you! Have you noticed that Gabot is speak in `Python`? Yeah, ain't it easy to learn? Gabot loves it.
 
 Before we start, these are the requirements you need:
 * [Python 3.6](https://www.python.org/downloads/) or later
 * [Heroku-CLI](https://devcenter.heroku.com/articles/heroku-cli#download-and-install)
 * [LINE Chat Messenger](https://line.me/en/download) (mobile or desktop)
 
-If all those have fulfilled, then we're good to go!
+All set! We're good to go!
+
+1. Clone/fork the repo on `master` branch
+2. Create a new branch `test` on your local repo
+3. Checkout to your new branch
+4. Start developing
+5. Add your changes and write commit message
+6. Push your change by running `git push origin test`
 
 > Please contact one of [contributor](#contributor) to ask for detail how to start
 
