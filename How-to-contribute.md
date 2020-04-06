@@ -115,6 +115,20 @@ Before we start, these are the requirements you need:
 
 All set! We're good to go!
 
+Make sure you already installed Heroku, then run this on your terminal or else:
+
+```
+heroku logs --tail -a gabot-dev
+```
+
+It will launch a browser and redirect you to Heroku login page. Input email and password
+
+Login success? If yes, close the browser.
+
+You will see your terminal is full of colorful line. It's your application logs and you will need it during development.
+
+Now you need to follow these steps:
+
 1. Clone/fork the repo on `master` branch
 2. Create a new branch `test` on your local repo
 3. Checkout to your new branch
@@ -122,7 +136,14 @@ All set! We're good to go!
 5. Add your changes and write commit message
 6. Push your change by running `git push origin test`
 
-> Please contact one of [contributor](#contributor) to ask for detail how to start
+When you're already push to repo, it will automatically deploy your change.
+You will see on application logs that heroku is building your application
+
+Wait until it said _build succeeded_
+
+Then you can open your LINE Messenger to test your change.
+
+> Please contact one of [contributor](#contributor) to ask for detail
 
 ## Contributor
 
@@ -133,3 +154,4 @@ All set! We're good to go!
 #### Developer
 
 * [KY64](https://github.com/KY64)
+   * Discord: KY64#2042
