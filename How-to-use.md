@@ -1,3 +1,7 @@
+## Index
+* #### [Command List](#command-list)
+* #### [Build Bot](#build-bot)
+
 ## Command list
 
 ### Help
@@ -75,3 +79,6 @@ List schedule on specified day
 ```
 
 <img src="https://github.com/CEB2017/Gabot/blob/master/pic/Get%20schedule%20on%20specified%20day.jpg" width="260" />
+
+## Build Bot
+
