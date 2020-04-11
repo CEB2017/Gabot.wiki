@@ -106,12 +106,12 @@ When creating pull request, you need to explain these:
 
 ### Developing
 
-Ah, hello there!:wave::wave: Gabot is looking for you! Have you noticed that Gabot is speak in `Python`? Yeah, ain't it easy to learn? Gabot loves it.
+Ah, hello there!:wave::wave: Gabot is looking for you! Have you noticed that Gabot is built with `Python`? Yeah, ain't it easy to learn? Gabot loves it.
 
 Before we start, these are the requirements you need:
 * [Python 3.6](https://www.python.org/downloads/) or later
 * [Heroku-CLI](https://devcenter.heroku.com/articles/heroku-cli#download-and-install)
-* [LINE Chat Messenger](https://line.me/en/download) (mobile or desktop)
+* [LINE Messenger](https://line.me/en/download) (mobile or desktop)
 
 All set! We're good to go!
 
